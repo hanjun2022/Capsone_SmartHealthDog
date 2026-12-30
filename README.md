@@ -3,6 +3,9 @@
 ## Database 셋업 및 실행 (Docker 사용)
 현재 프로젝트는 PostgreSQL을 사용합니다. 기본적으로 Docker를 사용하여 데이터베이스를 실행하는 방법을 안내합니다.
 
+## 제이엠 스마트 똑똑하게 건강하게 기본 앱에 기능 
+<img width="805" height="1746" alt="image" src="https://github.com/user-attachments/assets/0b3be36f-49b5-4691-8a97-84f9bf829756" />
+
 ### Docker 설치
 Docker가 설치되어 있지 않다면, [Docker 공식 사이트](https://www.docker.com/get-started)에서 설치 방법을 참고하여 설치합니다.
 
